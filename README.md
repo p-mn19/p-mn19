@@ -2,7 +2,13 @@
 GitHub Profile README for p-mn19
 Keep header.svg, about.svg, skills.svg and gh-stats.svg in the same repository as this README.
 -->
-
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="stars-divider-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="stars-divider-light.gif">
+    <img src="assets/stars-divider-dark.gif" alt="Twinkle Star Band, animated ASCII art" width="720">
+  </picture>
+</p>
 <div align="center">
   <img src="./header.svg" alt="Poornima Menon — AI and Full-Stack Developer" width="100%" />
 </div>
@@ -79,5 +85,15 @@ Keep header.svg, about.svg, skills.svg and gh-stats.svg in the same repository a
 ---
 
 <div align="center">
-  <sub>Always learning, building, and exploring what's next.</sub>
+  <p>
+    <big>Always learning, building, and exploring what's next.</big>
+  </p>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="stars-divider-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="stars-divider-light.gif">
+    <img src="assets/stars-divider-dark.gif"
+         alt="Twinkle Star Band"
+         width="720">
+  </picture>
 </div>
