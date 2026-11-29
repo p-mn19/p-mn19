@@ -16,7 +16,7 @@ Keep header.svg, about.svg, skills.svg and gh-stats.svg in the same repository a
 <div align="center">
   <a href="https://github.com/p-mn19">GitHub</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/poornima-menon-7b1227265/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:poornimamen2019@gmail.com">Email</a>
 </div>
@@ -35,13 +35,13 @@ Keep header.svg, about.svg, skills.svg and gh-stats.svg in the same repository a
       <h3>DevLens</h3>
       <p>MCP-powered developer workspace that gives AI agents tools to explore GitHub repositories, inspect issues and pull requests, and investigate CI failures.</p>
       <p><strong>Built with:</strong> Python · MCP Python SDK · GitHub REST API · pytest</p>
-      <p><a href="https://github.com/p-mn19">View on GitHub</a></p>
+      <p><a href="https://github.com/p-mn19/DevLens">View on GitHub</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>Readify</h3>
       <p>AI-powered reading platform that turns PDFs into interactive, voice-based conversations, with session history and transcripts.</p>
       <p><strong>Built with:</strong> Next.js · MongoDB · Vapi</p>
-      <p><a href="https://github.com/p-mn19">View on GitHub</a></p>
+      <p><a href="https://github.com/p-mn19/readify">View on GitHub</a></p>
     </td>
   </tr>
   <tr>
@@ -49,7 +49,7 @@ Keep header.svg, about.svg, skills.svg and gh-stats.svg in the same repository a
       <h3>Snapshot</h3>
       <p>Browser extension for capturing, saving, and restoring browser workspaces, including windows, tabs, and tab groups.</p>
       <p><strong>Built with:</strong> JavaScript · Chrome Extension APIs · Firebase</p>
-      <p><a href="https://github.com/p-mn19">View on GitHub</a></p>
+      <p><a href="https://github.com/p-mn19/SnapShot">View on GitHub</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>BillFlow AI</h3>
